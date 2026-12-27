@@ -1,0 +1,15 @@
+{
+  "code": 8,
+  "version": "0.7.1",
+  "notes": [
+    "Eingebauter Updater: Neue Versionen kommen jetzt direkt in die App",
+    "Behoben: Bei gleichzeitigem Bearbeiten konnten Geräte in seltenen Fällen voneinander abweichen"
+  ],
+  "packages": {
+    "android": {
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.7.1.apk",
+      "size": 31013442,
+      "sha256": "177c61ce7820aaa929a7c33bb93cdf93bd82082ebd222b5df0d3954cf04db57b"
+    }
+  }
+}
