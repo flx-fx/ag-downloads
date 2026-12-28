@@ -2,12 +2,12 @@
 
 Die fertigen Pakete der Ahnengalerie, einer App für den Familienstammbaum. Quellcode und Familiendaten liegen hier nicht.
 
-## Neueste Version herunterladen (0.10.0)
+## Neueste Version herunterladen (0.11.0)
 
-- **[Android](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.10.0.apk)** (ab Android 9)
-- **[Windows](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/windows/Ahnengalerie-0.10.0.msi)** (10 und 11)
-- **[Fedora](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.10.0.rpm)**
-- **[Ubuntu, Debian und Linux Mint](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.10.0.deb)**
+- **[Android](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.0.apk)** (ab Android 9)
+- **[Windows](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/windows/Ahnengalerie-0.11.0.msi)** (10 und 11)
+- **[Fedora](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.0.rpm)**
+- **[Ubuntu, Debian und Linux Mint](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.0.deb)**
 
 ## Installieren
 
@@ -18,8 +18,8 @@ Die fertigen Pakete der Ahnengalerie, einer App für den Familienstammbaum. Quel
 **Linux:** Öffne die geladene Datei mit der Softwareverwaltung oder installiere sie im Terminal:
 
 ```
-sudo dnf install ~/Downloads/Ahnengalerie-0.10.0.rpm    # Fedora
-sudo apt install ~/Downloads/Ahnengalerie-0.10.0.deb    # Ubuntu, Debian, Mint
+sudo dnf install ~/Downloads/Ahnengalerie-0.11.0.rpm    # Fedora
+sudo apt install ~/Downloads/Ahnengalerie-0.11.0.deb    # Ubuntu, Debian, Mint
 ```
 
 Danach meldet die App neue Versionen selbst.
