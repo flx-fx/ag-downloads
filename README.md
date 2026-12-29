@@ -2,12 +2,14 @@
 
 Die fertigen Pakete der Ahnengalerie, einer App für den Familienstammbaum. Quellcode und Familiendaten liegen hier nicht.
 
-## Neueste Version herunterladen (0.11.1)
+## Neueste Version herunterladen
 
-- **[Android](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.1.apk)** (ab Android 9)
-- **[Windows](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/windows/Ahnengalerie-0.11.1.msi)** (10 und 11)
-- **[Fedora](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.1.rpm)**
-- **[Ubuntu, Debian und Linux Mint](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.1.deb)**
+Neu ist 0.11.2 für Android. Für Windows und Linux ist 0.11.1 aktuell, beide gleichen miteinander ab.
+
+- **[Android 0.11.2](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.2.apk)** (ab Android 9)
+- **[Windows 0.11.1](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/windows/Ahnengalerie-0.11.1.msi)** (10 und 11)
+- **[Fedora 0.11.1](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.1.rpm)**
+- **[Ubuntu, Debian und Linux Mint 0.11.1](https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.1.deb)**
 
 ## Installieren
 
