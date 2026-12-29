@@ -1,10 +1,11 @@
 {
-  "code": 23,
-  "version": "0.11.5",
+  "code": 24,
+  "version": "0.11.6",
   "notes": [
-    "Person anlegen und bearbeiten ist übersichtlicher: Geburt und Tod haben je eine eigene Karte",
-    "Unbekanntes Datum einfach leer lassen, „ungefähr“ lässt sich direkt im Datumsfeld antippen",
-    "Unter jedem Datum steht, wie die App es versteht; Punkte beim Eintippen sind nicht mehr nötig"
+    "Neu eingeladene Verwandte werden begrüßt und in fünf kurzen Schritten durch die App geführt",
+    "Neue Hilfe auf der Startseite mit kurzen Antworten auf häufige Fragen",
+    "„Zeig es mir“ führt Schritt für Schritt durch das Eintragen und Verbinden von Personen",
+    "Beim ersten Start stehen Einladung und erhaltene Datei ganz oben"
   ],
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -12,10 +13,10 @@
   },
   "packages": {
     "android": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.5.apk",
-      "size": 36834174,
-      "sha256": "f6b759e8134d8f0a80a7030d8f132c880a4442b46a1d49b88cab98b0e0a7f795",
-      "signature": "P/9qPmUDCnU2lRby4Mj8gW6YFD1LY+ox0e5QcuMQKP96qfbDLLKqorxMqdgOfs1DKpQZYQ2Hq1EqM2AhfopbuXzLcL40vODS9LJ2t6j5tp3PGHsySHKaSP8bDA/JNIDhRuYKZf5lwt8KwMmKPd4WaAQ90xDaCmiwb5Dw081GB/NtitKwOcvfKgzdE10hpik2w0eq6M1+w0HMZtfZdmCzbQoj6vSOrkMI4evYojeFQstHwrrIlS+Z6rVViLh+rBvlfr3EL5SKOkQrj59Zy69qlXadn9An7pPES7hDNWLOXFgafIOC6MzO6NZ2aH5EkhtAIY/nV+jzXpfGvrHrvW1s1LbyULCYXE+GwBypUfEg2KkV3hrspJU8qiBgrk8o/uZBnaff4kKXBLdiXL4RQkqSnRrO1JDdJHEPm7wDLnAk+XyDhx37qGhMAkdn3MdSvcgP5KZDucgp8JuAM9Ze+I2FCdr8Ic/4FPjaCl+7be1VCnwY0YKgHWhDw66Kcxotei260Uq97gMZhAeS7U6lPxskbkEftHJGA0umlo3z2XB4gHvrJfuR6nqykHUuzcPnBmLEWs0wZQHz85guuEj58Ui9K+8q/AXazJ7qKfd5CI4cn7E14UdWXSVF50Sri+pf756PjrbZaPkBUQ0YggTJu0zpox1YTkBKBB0WxhlogNGul3I="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.6.apk",
+      "size": 36965246,
+      "sha256": "c70cf695d9cce221186505d4ab3ab3b4d358a0e78dc4c76a10a32b96cb0371d8",
+      "signature": "Eto46/d6M3/cW5Zqgvzi/bq0a9mlKQ6esdaP36Iw4/QNM00EES9x/ci/DuShffUkx4k1fdQT0ntbHKdtZdGlfAMjRyugkHkCl/aNEne86pIHrJHPz0ZV6zj8EiwlMlvuTLIwEs4CLmcIEA7/jEKKpsz/+B/8OriW6Cha0PfurCRjHY73oaxRPp6VOhidiXnYDKCi2e8LbyyMZ8Dxo/9EdtwmN3umeXIpEI1BFLc8Qr3mYzCXABVSLy+sXGQddTAIxrcybQGEupgPoRMSkJQl9subhnF28d+wGacyr6nHMkKYjXuxLDRTXAKf9rqLfufs1UkT2mc8y70m+SKiav3hSq2BbJJKcouTavVWqBAxvMgbHbHhY8dsCkgsuJI+7wB4X8V1dWNaAT1KBuBz1Vj7Z5j6/QhOp1pcrhQEZ29KFl4hvOrAdQiISoGKKTXxvitAbIT5fRRttpWtxqB0rbeKiZfjYN/CNMTBnxWFse8XDH9VK6Amv3Zr1LjuXyXG36amy7DhXhbimPOlhO1SMgZ5xub0ms6UadczoveK2zZYldvvFrn5GQ/MKfM7wbS8gM0CYWVLi7H56wF4ynOvNwqxW5CrMOJkv0wh7E5qlvpwFJXxYPA9ngtTI1apbYst8JJmsjXrXpWd3Hd85tOhFRi8u2jksFL6xnXWVQVSN3W5fCc="
     }
   }
 }
