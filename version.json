@@ -1,12 +1,13 @@
 {
-  "code": 14,
-  "version": "0.11.0",
+  "code": 17,
+  "version": "0.11.1",
   "notes": [
-    "Neu: Teile einen gemeinsamen Stammbaum in Bereiche auf und lege für jede Einladung fest, wer was bearbeiten oder ansehen darf",
-    "Neu: Verlauf der Änderungen und frühere Stände je Bereich, Zugriff lässt sich entziehen",
-    "Neu: Familienzweige lassen sich auf dem eigenen Gerät ausblenden",
-    "Viele Familienzweige sind auf der Startseite und beim Anlegen einer Person eingeklappt",
-    "Auf der Karte zoomst du mit Doppeltippen, Halten und Ziehen"
+    "Im Stammbaum findest du Personen über die Suche, und die Ansicht gleitet zu Zweigen und Personen",
+    "Beim Zurückgehen bleibt jede Seite dort, wo du warst",
+    "Nach dem Anlegen einer Person geht es gleich bei ihrer Familie weiter, der andere Elternteil lässt sich direkt mit angeben",
+    "Auf der Karte gleitet die Ansicht zum Lebensweg, und das Handy gibt bei vielen Aktionen eine kurze Vibration",
+    "Beim Verschicken einer Kopie sind lebende Personen von Anfang an geschützt",
+    "Bessere Darstellung bei großer Schrift, Suche mit Umlauten überall gleich und einheitliche Symbole"
   ],
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -14,28 +15,28 @@
   },
   "packages": {
     "android": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.0.apk",
-      "size": 36539262,
-      "sha256": "6eef34b4a455fb3bce25a707dca95dd221af82dcc51cf9ddfb960cbe5737cfa9",
-      "signature": "qyWqhw2P2pbrgm2OwiUkdxboq2NVSmlPAZ4U4x6yTihguJn/PnyFaXp4nEjuBFQAqirqeMrPfT8P35ZMYwmUISjuoaEKPrh5HfdwdARAsTgBwUOtr8wFkoVzzc9hmMolnMmsYRJXIp1ofGP/HNJO8M8kWaiw4cdkQ+orbZp51r2iNJaI9Fc+nXejTGXC+m1591d78P7y/c5xZQSqH2ge8FemtI/HYHtJcdbjW2LGMZuwYsQeo9TWmlKCJvNYceeXKdHToClO/Dj7a4NV467/Wh/J4mVGcK9B4+HzmkWjHma/qqm3PWbFI+uQf1spuLK3wcu3dlc8nCnNrvZWsDiw9N8E1PjnRkWbjxlOJYtSzAoO5JSRj8seevs5uHDktG5oGbdeEhBhirgY+1k/HR3mFI5aiJP6jRLQj9wOHc2/6OesKYmhiytTRZEQkSNzKYoKhsxrI6lg6Zb+S6enPFOOIWRfLoF8YsfkRa1TnpasKGT6YbemX3o2S2SPRUK9E2Zb9qDIMRHSJzqGcYK9UnPQRBCcxmcmlEaBpE45yzTUuPH6gZOQ5P9lkIlVbFDoZm36De69fw5gBMFvMADKmlMEGHSnXH8Lq/vl5SKoEzK0jrqmz7UD1I4v8hPfbRh1YeSzgc68Iy/+/K6O33sflq248zf2rRU867+BdsnE89NGXSM="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.1.apk",
+      "size": 36637566,
+      "sha256": "6575b00f78d005318867f53156f6bdbf5d080974127d20f57eb7f3cdfe25df4e",
+      "signature": "4jPUNUDRSJLJYAaC4+w1nfp+SwmCOPNfvDiCUE8DTijE/+iAJwMgUnGq14Zh5ypww0NB7n+31EZxMmNswrNWfnfqQcxfcLymFtdVTZmgsWXtyYw8DTSHtle8QkH3Uzh759AsD+5WXLh1YD6EWy+ab3Km62h08kuf0nysezEDycCOF829URfCs+gFvnjsOt9MLKFkhvlMI64PjbiTnnd4avFhqbwjvLxdpJSQ27x3vWmDviK2/2tW2om2/EnPfOrbJRwfkv4MLI4HeRSS1hIzzMcwjR/YFZhr8hVU8jFxiURTUR4NnZsCT2TRfcULiDS5JXR0VSSpPNHSgvhIoaJazGk9K8ln2Kcp3n2hPSB+6mDoLU1UBOCKXsWEPjWUlHhbiynHgtANDnNQRKY1QDAIbiX5syj9OfWn5B8W3e6CGNPpJBKy4ZNKk8afLaumXt2Mk96t19xE382benI9Nmu3P244B84EeDiAtQM/j2U2MX2+c2Iedl2UlHjGaf1CU4bH3kTdK381nvyD1xdEeh3ykjvO4ZEp0ujc2nueNT6nHCwp2eHpNg6MzBiZTxrETHXYdhOySKDojPbYR9yLtBh9Y1jY9AEVcQtcddNlVA07uPCSI6IGGKsQnZWUK/pRvmVjt2VfD0pgqDPakCZxso7Dti8LZ2Gs/dpA8TbCRns82iw="
     },
     "windows": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/windows/Ahnengalerie-0.11.0.msi",
-      "size": 81449328,
-      "sha256": "04442a6308a95efb5dadab989ea5ec2b949d09f7e9aae4f0be38fa472f3bba7a",
-      "signature": "aSMKR2XcFj0gZgsUtL2Dh44gYJCaV+xTOObf7P3ge8bYXA2ntMnRBbOwXjducfGEiQmWpGr2qwVDyR+w/XvRWuYL4i0hvWrSkqoCiWpSX50aegRnqUMQ9u0tYW3Xewh8YmT2WQsP7n67GHDOwM502GF27z+rutO3VEPDHpojUlYqymop6yZhB62V68gtnE6p+iJdmX+vb6J5wkRtFLo5eIWHMVMaBkBbZsknz9gdmYEMInpFsoh2j5AhDTPBdVrzSsIow3yACueHyvAmQ8qerQIZGrA723GQcvIT/IH4umSoxjuHw1w/ugNAvA6GYP1E98iqtHcIbLK0yRHAMRjx6XsPicOQGTBAEZVMoVEBGXqT8XXud/0PESS5wdkmsy6EPAri5KRdJk7agyBLRLRjIai8Zj0pR7eQwr28an0q4ikIHEd5zAu9dlXHtv2T2Xew+5lykr21Z1xx33WSz73KW9SRcVgAv2PVwCrvC+7oxfEXd/q+5/D2NqnEEUOI4lioTHaZrHYcxHtd3VDZco+9LUnrUMCslzJagl06pOreFkKbu02am7rjBk4gGSL3Kocsknz7x7b3UVqclpU8a1J7kzjEWBr97jlVek/NYYZN9TQH63+JspSE+bNhJQ27PXULPBCNubAbdS5XM0qROu73o5o4VRzeHE492jFpZ3eAPJY="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/windows/Ahnengalerie-0.11.1.msi",
+      "size": 81523056,
+      "sha256": "db61191367568a0b2aede7cffe8351078bbd51f473367250747987834472a3c6",
+      "signature": "tIGKqL69BntIFmNgE+SDgsQtvIXos1gxXzNvX64l4huRegQx4/ho83WMj8xd9WlRZMRgqfOtOvoGe5JTT4YUPTu1Z8vksphlryw1TYDoLaGkmIL6aJYeKkO+6KZMXpDGy6nGlRByOYzuFQaTObCvy3GNmqtEqca/VM85w3jrmGVF0ou3K5svfYesU1lHouSy7eDi6IiBHcN9hPNhvltuqZvZjALGuM5ZYk0zIWnvU9mw6kQ4SrFpInKcNYQnJwp63t5isnPG4vEARjqw34GXUSZtVDg4Djde7tLTHGLAnwl1174q8NlkUhpz1rSUWOY234Xl3f1Xh5PAvKFSZjneXEN8ArDOWT2ZTHtMC7ouy35AUFKmVGo8+vdNV21IYe+f4ml18I4V72Sx2n0XUm59LqiL8SF17Ko9SkBciBaXvCNApfiJJja4SD2pP/maTZgva3Kk+/CjSoF8OA8to5UrNRUlht+ZKX2kQc49aUiHPlH5KSTJk9Rbgz41lR+qOsJPW+QKB/PTiAsk4hB2O36Ahesh/v/iXn0NZTF8Ss4nI69GrJMhrXmImuYkyaq2sGAva0NVTBzdLKBbkLzaZLhQaYQitkN4KAzfyHbdJAWaQifJo9dCAWJ6N5ma1G7NqBD9A1Q3nicAbnPgWrp87+gabRjC/Aau3z3Yk+K9pvRtqp8="
     },
     "rpm": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.0.rpm",
-      "size": 69741602,
-      "sha256": "ae652e58884bd4e7c85ec8094ced19a10d2459bfe130bbf0dcd687ba2ac1eb32",
-      "signature": "V5oGh1VtEJtSxLAfU7hBNF7nUtpdfpJmjuhaHDFpqo+27Yfp7hifp7oFgJxPLurkiI3Y4SIrXNGS4uEGvUCDkiEbPMTK2TYgdZy6S0xlSS5ZosHdgy7Ysj82XhW8L/ItJoRFK6n0ivHzCkicWyHsVIWA6rW7e9vkQ6OSWzNbZ5sL5e+vMNLkhUzJjj9B+qONBPetExDIIphjnqqNRh6TvnBQsPuO9I68WyamaPcuSctaoBlHxEOZIe0KfJ2I5zWaNPyYIJUftgOf5acMkCf1jIT3XAvHiQxZttq14PGoktkhRx4kzi83GdUuB6ZqjlWHmoiCXIRgikbpc15FyrrmRTz4L6HNuR/GIVGwgjVZUEsCQZ5U5QnoGPLJjsrPDjBrDD9Nj/xhFu41MVtuuL3oloaf/JDblqXpx0VrvWmysfkAawTiO0oSFqO+QTnYKPD9ruUsJlA6ISsKCLwh31CEkWGZ4HPzHgZZ168vjaRsN6NSo6N6lzrG77SBmzE1p335SV7Se/QuM0R0PZACgKjG496y8PT22/4NR5h3cKa/NridW5xvmLYUZWDds+Qe03nrWiznigxuE85hmjVP5OQdfVQ8VBTnmW0L6ro5QzBXxo+sZRYN5caJnimKCxEjQtRlfLngpT85AhB9cnHJgHdOTdkrIWvsHhNVYT4QkPNoF9A="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.1.rpm",
+      "size": 69807534,
+      "sha256": "8f9b32b5764d9b2a93600b3bfd006078578e9d7323b67dd2a35ce40983ec0944",
+      "signature": "rsXAxYTacQLWBlscETSJKWUPLEd/2xffRcbIdeuOItXwUU7t4m9hppiX18RPbl3YIhlfSPVfW+CIePnA9EfjvjFHttgDidm6QEpfVowjPTpiXTehz86BVH2f6lrGxqw12FCTj4d9DZK8I3aZZQoTxQQb82gxXfs42fWdxNuMjDyulVvNTHbbILVRdUzB5FhpUWANRLC+My9VbAwBOmwe/fyR3+efgqQMXbVqe28BlLp7Krn8ldyhgBimx45nTVf/TxuBUccp3WTZ3sJ7Qm68e8G9jnKeL9rmUibzFIi+f2WgR94nahWOiZC801DHRTRMtUiz5k9ZDDwQrdWw9T/1qukLxJbUglIqsPWo7A8rm5zcmO4qIuA8w555W/aUWw/u1sN4I9itc8w3qRmWNviWlQVSj9UU9+nOgYvH5wlYs1H9NPaYUQb+oDU1dk/7Cw4hmCrSHq/1xSizKFbSf8SD+hB9zQE8JeG+kvGcpnwGfFWtXbv3tJ7PBQ6ypQBKOfm51NSU8ewzNzD0ry9dwj49pNzlBFg6Gcoq/4XsMC99xWF8g0yiud0oNUBFAX/DP303Goq243xc2Z0VRiVNnfdxhAX0A6Mkibi2GvMgdT+H1vW3oGUYyF6S7xJPJZ4qGSOFBfp/XcesAsRRRaU6oE20URYFI23vfU+8GwPgDaBdMz0="
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.0.deb",
-      "size": 66751868,
-      "sha256": "143b5ea7607e42e6a3ede7876a3cfee86d995a940da0a5ed4ef0334fcc43edcc",
-      "signature": "ViX4WFmesiBA/JrXlrj73i8EwL+cA9ht0WI/BExU9TcnW6kczr2QKXujCJMyXPBYUA7QUtEIzDEiweUMYRLKNnfG9LDadVtfg6/wk+KNQWcYng3xSeAsPxUUtDvgSzKG6Qdrx/rjGIsGK3dniZaxZ4TY8CtA9qx2nxaI40hx6vv+7c/hFzKFNf3pdk4G+0IJgwDd/ce3nAEZ7xbuyo4A2OcA+Ptb4WYjSPzXuiyAnRmBeBGFy4cuPdHGM4v7Uv1LDITISLnPpZz5Ks+r+j7pJEmZC6wdQFXfV3GFzL5IRdGAJv0Ull4588agu4VZlUa3DlbY3ohruXJ/JNMC9XXG9jnG8MTpgluYr1MwNlQrlD1wyf0rT5tuEUUPjU+TxETfBZth06ldeveWwG1GTC0w96qkCPri0OV8ignPSEVF1/qMVunRnAOFCX3Oul/AdO2Twu7L84RCN8q8K5tI43BWF3lUgNyZvdic3/wYeBo8AxYQZKPf4LxnXDHghnEEjki1574O3axnhD9nZtAeAl75+KnOzXpTWzoA97e17rRyE4Z6fQBTAlGToRowRcsYMP8aVQaeulrmjcx/F9oYLfqqAjdGieAmGuhN2Ia2p5OvyzEALVkH7Q5kG501bR0toLTaWnhemyd8S73WLyLBlZwyh0WaClj06vRb9Oi3O5jTPDI="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/linux/Ahnengalerie-0.11.1.deb",
+      "size": 66837392,
+      "sha256": "f747c7f02e50808eda8c5f92b09058cabfaa9320c22ed72169ba68b9a1e01cda",
+      "signature": "jc5p3IYekdbGKcKCbrdW4fxwpEhXuz09Cx/vLjrYc/yzVWq9TDcqoUbW1tZzenvO0enrEi586YlLRfZA0dylNDX6vcszygr4Xcc7ERtCV0JCwQRA0OXuhRnn8aa3OVZZpS5tO11No/qWGRjoDgc71ik+EVVcekBetQjfEFFmG+odCurbl5smS12Ped7Wu2YTynhhG8htzCvf5Jnx2XdYTjRRqo/EQVbk0K6r/rp94tTsCpxQJqUr3Db0vZpj1czbPOWA2TMqCP6oYjpUo++FqIiOKuVacLEjZRNCAcPbVEn4Z+QUwkwfM7OM223ON/hrx64af5wXOr+DOyXgqULxzkTaDi5KxQ9cb0gmKZKJ8DUnJVUkd3gP1ef8gN4A2FUrlnw/H8TS55Mt05/YkA2tp6J163lqCxytlAdSq3ZYKTc+a/TV/ZRu6FlhWHuQh2NlZayBC29ckSVT/JUYq4f8npWrCvt/tIQyN9RTcQN9I6t49wM4NG5dYiX6YDlLqdp58YBHUzLNP/supqViMkCHGZLqz4GjfnmtOaqBxjrlmkVvNWu8ROshMBaMedwUxkr3uP29ZPV91WDrubNoO/KNV8PgpwmOq28VYxxHiGu++eCbYgMpvDszUHxlqSsO4OBqhlVbPYA8Y4pwzw079ULx+W0p9LIJysndCy2zQWZteRU="
     }
   }
 }
