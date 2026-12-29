@@ -1,11 +1,10 @@
 {
-  "code": 22,
-  "version": "0.11.4",
+  "code": 23,
+  "version": "0.11.5",
   "notes": [
-    "Der Stammbaum zeigt beim Heranzoomen auch Nachnamen und Lebensjahre",
-    "Doppeltippen zoomt jetzt auch im Stammbaum, mit anschließendem Ziehen stufenlos",
-    "Die Startseite zeigt jeden Tag andere Personen, bevorzugt solche mit Herz",
-    "Stammbaum und Karte füllen den ganzen Bildschirm, und ihre Knöpfe sind im dunklen Design besser zu erkennen"
+    "Person anlegen und bearbeiten ist übersichtlicher: Geburt und Tod haben je eine eigene Karte",
+    "Unbekanntes Datum einfach leer lassen, „ungefähr“ lässt sich direkt im Datumsfeld antippen",
+    "Unter jedem Datum steht, wie die App es versteht; Punkte beim Eintippen sind nicht mehr nötig"
   ],
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -13,10 +12,10 @@
   },
   "packages": {
     "android": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.4.apk",
-      "size": 36817790,
-      "sha256": "03ff42667f743baa5915642f08aca58d49baed6c6d845fb05981b6a64982f977",
-      "signature": "B0k6Qvkg1tzSfJw2/EaWH2a7foUdq5l2cDT73th6OPXPvMrU10j/4+vtezzur3lMDkPRB/pD527w5sjwK92E1rQMHMgbC5+Gc2ypfQRTqas1MoNKnMgdvdQZtPvHyjgWLrFXz80dnuOj+JCImc8RrlFBFXHd1cevQuUYth4tIVIUk+w+79di0WqA6fEfhjpof2XLDqPtcPxnujBUmNHsy2UO9TmLbVBC3+UhR5YdT9gRwacp9DEkFJiCHB+LaqhyLHa6MguH2Qzu7jB/13Pu1uktwR817xCdBi9P2ggRzqfLlJmxlb8tW2N8BbzQBgYUqERpiUt3yvfT3mc24H+q/RRGo+1cRYEyoGilMWbcNzwYrupW63T27tvYrY13inu2Dd5pN2nZ5VDOSHe7XR2uCG10FGBrog3sHXCzD2NrOoVxQoRIKd99CUWENuqGY9H5V1czaMV16R9FBpaAUSky+CqDp52cnUXdQldjcrDOD7MBpEJmqjaUfX8X0KfJ9ebKi7k2MGjVgpuvkTxbqR2aMMBEbHKBOmYulogXT1o9rximZZNuEQRCFU8W/pL7sHitPm/iSkE/GmL04cd6FN6BAc8BxU6uoQdZ6G1WD0x0nhGLKIGKi/mI9uwZxDs/3PUov9v4ZGrNKxB6JKST77QlZ6JwMcfj5N56iMmQgHqUakI="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.5.apk",
+      "size": 36834174,
+      "sha256": "f6b759e8134d8f0a80a7030d8f132c880a4442b46a1d49b88cab98b0e0a7f795",
+      "signature": "P/9qPmUDCnU2lRby4Mj8gW6YFD1LY+ox0e5QcuMQKP96qfbDLLKqorxMqdgOfs1DKpQZYQ2Hq1EqM2AhfopbuXzLcL40vODS9LJ2t6j5tp3PGHsySHKaSP8bDA/JNIDhRuYKZf5lwt8KwMmKPd4WaAQ90xDaCmiwb5Dw081GB/NtitKwOcvfKgzdE10hpik2w0eq6M1+w0HMZtfZdmCzbQoj6vSOrkMI4evYojeFQstHwrrIlS+Z6rVViLh+rBvlfr3EL5SKOkQrj59Zy69qlXadn9An7pPES7hDNWLOXFgafIOC6MzO6NZ2aH5EkhtAIY/nV+jzXpfGvrHrvW1s1LbyULCYXE+GwBypUfEg2KkV3hrspJU8qiBgrk8o/uZBnaff4kKXBLdiXL4RQkqSnRrO1JDdJHEPm7wDLnAk+XyDhx37qGhMAkdn3MdSvcgP5KZDucgp8JuAM9Ze+I2FCdr8Ic/4FPjaCl+7be1VCnwY0YKgHWhDw66Kcxotei260Uq97gMZhAeS7U6lPxskbkEftHJGA0umlo3z2XB4gHvrJfuR6nqykHUuzcPnBmLEWs0wZQHz85guuEj58Ui9K+8q/AXazJ7qKfd5CI4cn7E14UdWXSVF50Sri+pf756PjrbZaPkBUQ0YggTJu0zpox1YTkBKBB0WxhlogNGul3I="
     }
   }
 }
