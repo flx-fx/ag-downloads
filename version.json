@@ -1,13 +1,10 @@
 {
-  "code": 20,
-  "version": "0.11.2",
+  "code": 21,
+  "version": "0.11.3",
   "notes": [
-    "Seiten wachsen aus der Karte oder dem Knopf, den du antippst, und schrumpfen beim Schließen dorthin zurück",
-    "Beim Zurückwischen siehst du schon, wohin es geht, und kannst es dir noch anders überlegen",
-    "Felder, Ereignisse und Zweige bearbeitest du jetzt auf einem Blatt, das von unten kommt",
-    "Die Suche im Stammbaum liegt über dem Stammbaum, der dabei sichtbar bleibt",
-    "Den Ausschnitt eines Fotos legst du auf einer ganzen Seite fest",
-    "Die Ansicht des Stammbaums hat in jeder Zoomstufe runde Ecken"
+    "Tippst du auf der Startseite auf einen Familienzweig, siehst du ihn ganz im Stammbaum, ausgewählt ist die älteste bekannte Generation",
+    "Die Farbe einer Personenseite reicht bis hinter die Statusleiste",
+    "Zum Ausprobieren: Ein neuer Knopf zeigt Stammbaum und Karte randlos über den ganzen Bildschirm"
   ],
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -15,10 +12,10 @@
   },
   "packages": {
     "android": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.2.apk",
-      "size": 36768638,
-      "sha256": "04983f4d3c92fc5839a3ee8d23322e33d30c02a2580b65ce78337db0c899ba7d",
-      "signature": "tJiVuAFqW0QlnknB79DcEQEV3lekI66IeL6de1I2keRveoNwKTNvES69KXNWdDGha2xUcF8cclN6FDwLQkX2Vdl12gIzkRoy2OtfpUMTVLUHD4Yanou6R3OtGugxBJbZeJk5jB+0BHdmNNVLFpbtFRg38YpO+yeB6s1CCw5XOQ5xp1XiMu8XplX8WUtm5WCWz6pJk/vGN0GcS/ataOLaPvtwww96KW9/wdR0izFn7TK+upANpFISSXeTewAKaqa8OPbK10Hz3tSo3cVxLfLgQ7ISiROWYBQP8KqTYMSo2HaVXgV0m7Ph8tNO/TUD2yOX52ozg9tpj+UqxQjZRljpF4154ADJL2kM42IRhdcQpXAM1ejMI1wlyhBT8VZT/dqma4+bx1mhgB5B/gPcPS+aeUNi53coVVUfJ05LuvuJvTRqp8SerVfdXkb+fcEd+pg06sYV+qSAfb0P9onsigw9blFWHTwpItouJZITgolnaUgTQsZSe8vP1RhvpjDMWYO8Ltk9mK4kP/lfncTFBr8nv5SasaPEIRj8nzmBJMqDhbNWS5jqr/lR2F9DHLuy6z+IiYud3apWOmd4PE3FXKBcjTJoN51su6PmMVYtzGO+2GLrau4yPexRJgtAoTm+LUPhKNRyO7dCs7Q9PF68BeIyv+O279KIXLRVBZIPt/eGbSQ="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.3.apk",
+      "size": 36801406,
+      "sha256": "1730ba5576033f335c9e295e460c19b2302800505465ba4cec109efc5c2c4d6b",
+      "signature": "LMqYhTSgh86ZKG+v8vQv51jbuByYVGZFa00C8Mo+RonTa03D+izDi9/uBvlV1mgxYq0u14SgAa+MD71UHGtHFXOCH/dXR7NDc639JgeFwPQsAQEUUxxzMuC/qXSnzT23n5LGWK9y9EZGnllarhnp8ko+UhTWCXx+/K7WB65Fl3obotUNDjEQGBQ1tBW4eVgfzakZXvBm9Lt/hiqTTczFsI8Pl5BeakM4CMRsLehsW+7apNYIm5qhbsTxertqU5z6YQBYpG+Ps+4ulL+CbLL3D5cnjs2SPj5EcJxCRCAFB619v6t36uYwQOKIERRvKcIp9XzX8NIDvOfYJk+ik/EBhwRYtMzt4KwMJYVzPj6i6XSz3t5iRxyFp5OYQEdDRCAPL/bAzRyRecNFcYT0RN04AfDLHzLdhryxKDgPF/aBfpqvzihVHv/8w1Vr4ECDj5dZ9P6LbPgPBlJOxmXD403uJ4on4aBof/ImvMf5omiztvryJsvptNUv2z8PGpUlhdv5b0S4DzXTvPN9OJlJ8CTMw24QbyuCuaCX9SuTB6G+uO7lc5Ixu6uHIfZCrLCA7SDJfjYY9oLMxH+U82UaLMF3oiLS1OdpGslOEi+r4UHvheFmyVUIXcM+z7XQpHmoHK7kltmxDJDGu1ywjEqu/mw4t7tLlNw++3QH8inyTnqih38="
     }
   }
 }
