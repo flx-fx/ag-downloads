@@ -1,10 +1,11 @@
 {
-  "code": 21,
-  "version": "0.11.3",
+  "code": 22,
+  "version": "0.11.4",
   "notes": [
-    "Tippst du auf der Startseite auf einen Familienzweig, siehst du ihn ganz im Stammbaum, ausgewählt ist die älteste bekannte Generation",
-    "Die Farbe einer Personenseite reicht bis hinter die Statusleiste",
-    "Zum Ausprobieren: Ein neuer Knopf zeigt Stammbaum und Karte randlos über den ganzen Bildschirm"
+    "Der Stammbaum zeigt beim Heranzoomen auch Nachnamen und Lebensjahre",
+    "Doppeltippen zoomt jetzt auch im Stammbaum, mit anschließendem Ziehen stufenlos",
+    "Die Startseite zeigt jeden Tag andere Personen, bevorzugt solche mit Herz",
+    "Stammbaum und Karte füllen den ganzen Bildschirm, und ihre Knöpfe sind im dunklen Design besser zu erkennen"
   ],
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -12,10 +13,10 @@
   },
   "packages": {
     "android": {
-      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.3.apk",
-      "size": 36801406,
-      "sha256": "1730ba5576033f335c9e295e460c19b2302800505465ba4cec109efc5c2c4d6b",
-      "signature": "LMqYhTSgh86ZKG+v8vQv51jbuByYVGZFa00C8Mo+RonTa03D+izDi9/uBvlV1mgxYq0u14SgAa+MD71UHGtHFXOCH/dXR7NDc639JgeFwPQsAQEUUxxzMuC/qXSnzT23n5LGWK9y9EZGnllarhnp8ko+UhTWCXx+/K7WB65Fl3obotUNDjEQGBQ1tBW4eVgfzakZXvBm9Lt/hiqTTczFsI8Pl5BeakM4CMRsLehsW+7apNYIm5qhbsTxertqU5z6YQBYpG+Ps+4ulL+CbLL3D5cnjs2SPj5EcJxCRCAFB619v6t36uYwQOKIERRvKcIp9XzX8NIDvOfYJk+ik/EBhwRYtMzt4KwMJYVzPj6i6XSz3t5iRxyFp5OYQEdDRCAPL/bAzRyRecNFcYT0RN04AfDLHzLdhryxKDgPF/aBfpqvzihVHv/8w1Vr4ECDj5dZ9P6LbPgPBlJOxmXD403uJ4on4aBof/ImvMf5omiztvryJsvptNUv2z8PGpUlhdv5b0S4DzXTvPN9OJlJ8CTMw24QbyuCuaCX9SuTB6G+uO7lc5Ixu6uHIfZCrLCA7SDJfjYY9oLMxH+U82UaLMF3oiLS1OdpGslOEi+r4UHvheFmyVUIXcM+z7XQpHmoHK7kltmxDJDGu1ywjEqu/mw4t7tLlNw++3QH8inyTnqih38="
+      "url": "https://raw.githubusercontent.com/flx-fx/ag-downloads/main/android/Ahnengalerie-0.11.4.apk",
+      "size": 36817790,
+      "sha256": "03ff42667f743baa5915642f08aca58d49baed6c6d845fb05981b6a64982f977",
+      "signature": "B0k6Qvkg1tzSfJw2/EaWH2a7foUdq5l2cDT73th6OPXPvMrU10j/4+vtezzur3lMDkPRB/pD527w5sjwK92E1rQMHMgbC5+Gc2ypfQRTqas1MoNKnMgdvdQZtPvHyjgWLrFXz80dnuOj+JCImc8RrlFBFXHd1cevQuUYth4tIVIUk+w+79di0WqA6fEfhjpof2XLDqPtcPxnujBUmNHsy2UO9TmLbVBC3+UhR5YdT9gRwacp9DEkFJiCHB+LaqhyLHa6MguH2Qzu7jB/13Pu1uktwR817xCdBi9P2ggRzqfLlJmxlb8tW2N8BbzQBgYUqERpiUt3yvfT3mc24H+q/RRGo+1cRYEyoGilMWbcNzwYrupW63T27tvYrY13inu2Dd5pN2nZ5VDOSHe7XR2uCG10FGBrog3sHXCzD2NrOoVxQoRIKd99CUWENuqGY9H5V1czaMV16R9FBpaAUSky+CqDp52cnUXdQldjcrDOD7MBpEJmqjaUfX8X0KfJ9ebKi7k2MGjVgpuvkTxbqR2aMMBEbHKBOmYulogXT1o9rximZZNuEQRCFU8W/pL7sHitPm/iSkE/GmL04cd6FN6BAc8BxU6uoQdZ6G1WD0x0nhGLKIGKi/mI9uwZxDs/3PUov9v4ZGrNKxB6JKST77QlZ6JwMcfj5N56iMmQgHqUakI="
     }
   }
 }
